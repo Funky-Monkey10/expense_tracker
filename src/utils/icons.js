@@ -1,0 +1,77 @@
+import {
+  Utensils,
+  ShoppingCart,
+  Car,
+  ShoppingBag,
+  Film,
+  HeartPulse,
+  GraduationCap,
+  Zap,
+  Home,
+  Plane,
+  Repeat,
+  Sparkles,
+  MoreHorizontal,
+  Briefcase,
+  Laptop,
+  Building2,
+  TrendingUp,
+  Gift,
+  Coins,
+  Tag,
+  Wallet,
+  Coffee,
+  Smartphone,
+  Shield,
+} from 'lucide-react';
+
+export const ICON_MAP = {
+  Utensils,
+  ShoppingCart,
+  Car,
+  ShoppingBag,
+  Film,
+  HeartPulse,
+  GraduationCap,
+  Zap,
+  Home,
+  Plane,
+  Repeat,
+  Sparkles,
+  MoreHorizontal,
+  Briefcase,
+  Laptop,
+  Building2,
+  TrendingUp,
+  Gift,
+  Coins,
+  Tag,
+  Wallet,
+  Coffee,
+  Smartphone,
+  Shield,
+};
+
+export const CATEGORY_ICON_OPTIONS = Object.keys(ICON_MAP);
+
+export const CATEGORY_COLOR_OPTIONS = [
+  '#8B5CF6',
+  '#A78BFA',
+  '#6D28D9',
+  '#22C55E',
+  '#10B981',
+  '#3B82F6',
+  '#06B6D4',
+  '#F97316',
+  '#EC4899',
+  '#EF4444',
+  '#EAB308',
+  '#14B8A6',
+  '#6366F1',
+  '#F43F5E',
+  '#71717A',
+];
+
+export function getCategoryIcon(iconName) {
+  return ICON_MAP[iconName] || Tag;
+}
